@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://greater-london-2026-q2-32-haringey-zeabur.zeabur.app/sitemap.xml
+Sitemap: https://greater-london-2026-q2-32-hari.zeabur.app/sitemap.xml
